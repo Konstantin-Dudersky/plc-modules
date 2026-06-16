@@ -247,6 +247,7 @@
 #include "PMCNV-RQx8-v0.1.0/doc.typ"
 #include "PMCPU-ESP32C3-v0.1.0/doc.typ"
 #include "PMCPU-LLP-v0.1.0/doc.typ"
+#include "PMIFC-I2Cx8-v0.1.0/doc.typ"
 #include "PMPS-20W-v0.1.0/doc.typ"
 
 #include "doc/PMCPU-RP.typ"
@@ -266,7 +267,6 @@
 #include "doc/PMCNV-EnMon.typ"
 #include "doc/PMCNV-PWMx16.typ"
 
-#include "doc/PMIFC-I2Cx8.typ"
 #include "doc/PMIFC-1Wx12.typ"
 
 #include "doc/PMHMI-Keyboard.typ"
