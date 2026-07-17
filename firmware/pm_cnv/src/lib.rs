@@ -10,6 +10,7 @@ pub mod PMCMV_INA226x4_v000001;
 pub mod PMCMV_PWMx16_v000001;
 pub mod PMCNV_AIWx4_v000002;
 pub mod PMCNV_DIx16_v000010;
+pub mod PMCNV_DQx16_v000006;
 pub mod PMCNV_RQx8_v000009;
 pub mod PMHMI_Bx12Lx8_v000001;
 pub mod PMIFC_I2Cx8_v000002;

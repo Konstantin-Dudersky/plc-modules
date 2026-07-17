@@ -10,4 +10,4 @@ pub use {
     output_data::OutputData,
 };
 
-const DEVICE_NAME: &str = "PMCMV_PWMx16";
+const DEVICE_NAME: &str = "PMIO_INA226x4";

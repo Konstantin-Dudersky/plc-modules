@@ -1,0 +1,132 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: 
+
+
+BO_ 48 AIT_status: 8 Vector__XXX
+
+BO_ 49 AIT_meas: 8 Vector__XXX
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+ SG_ ch0_offset : 8|4@1+ (1,0) [0.0|15.0] "" Vector__XXX
+ SG_ ch0_tc_type : 12|4@1+ (1.0,0.0) [0.0|15.0] "" Vector__XXX
+ SG_ ch0_value : 16|18@1+ (0.01,-300.0) [-300.0|2000.0] "deg" Vector__XXX
+ SG_ ch0_status : 34|4@1+ (1,0) [0.0|15.0] "" Vector__XXX
+ SG_ ch1_tc_type : 38|4@1+ (1.0,0.0) [0.0|15.0] "" Vector__XXX
+ SG_ ch1_value : 42|18@1+ (0.01,-300.0) [-300.0|2000.0] "deg" Vector__XXX
+ SG_ ch1_status : 60|4@1+ (1,0) [0.0|15.0] "" Vector__XXX
+
+BO_ 64 AIV_status: 8 Vector__XXX
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+ SG_ channel : 8|4@1+ (1,0) [0.0|15.0] "" Vector__XXX
+ SG_ value : 16|32@1- (1,0) [0.0|0.0] "" Vector__XXX
+
+BO_ 80 AIW: 8 Vector__XXX
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+ SG_ channel : 8|4@1+ (1,0) [0.0|15.0] "" Vector__XXX
+ SG_ value : 16|32@1+ (1,0) [0.0|0.0] "" Vector__XXX
+
+BO_ 16 DI_status: 5 pmio_dix32
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+ SG_ ch00 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch01 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch02 : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch03 : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch04 : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch05 : 13|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch06 : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch07 : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch08 : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch09 : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch10 : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch11 : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch12 : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch13 : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch14 : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch15 : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch16 : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch17 : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch18 : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch19 : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch20 : 28|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch21 : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch22 : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch23 : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch24 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch25 : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch26 : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch27 : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch28 : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch29 : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch30 : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ch31 : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 0 LLP: 8 node
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+
+BO_ 32 RQ_control: 2 Vector__XXX
+ SG_ address : 0|8@1+ (1,0) [0.0|255.0] "" Vector__XXX
+ SG_ ch0 : 8|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch1 : 9|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch2 : 10|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch3 : 11|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch4 : 12|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch5 : 13|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch6 : 14|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+ SG_ ch7 : 15|1@1+ (1,0) [0.0|1.0] "" Vector__XXX
+
+
+CM_ SG_ 49 ch0_offset "Offset of channel in this message";
+CM_ SG_ 16 address "Module address";
+CM_ BO_ 0 "12312312";
+CM_ SG_ 0 address "Module address";
+
+CM_ SG_ 32 ch7 "Set CH7 state";
+CM_ SG_ 32 ch6 "Set CH6 state";
+CM_ SG_ 32 ch5 "Set CH5 state";
+CM_ SG_ 32 ch4 "Set CH4 state";
+CM_ SG_ 32 ch3 "Set CH3 state";
+CM_ SG_ 32 ch2 "Set CH2 state";
+CM_ SG_ 32 ch1 "Set CH1 state";
+CM_ SG_ 32 ch0 "Set CH0 state";
+
+
+
+
+VAL_ 49 ch1_tc_type 0 "K" 1 "J" 2 "N" 3 "R" 4 "S" 5 "B" 6 "T" 7 "E" ;
+VAL_ 49 ch0_tc_type 0 "K" 1 "J" 2 "N" 3 "R" 4 "S" 5 "B" 6 "T" 7 "E" ;
+
+
+

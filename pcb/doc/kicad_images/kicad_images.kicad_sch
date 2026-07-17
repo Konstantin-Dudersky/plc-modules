@@ -1,10 +1,56 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "2faf2419-6ff5-4f99-ba44-f714477e38cc")
-	(paper "User" 150 50)
+	(paper "User" 100 40)
 	(lib_symbols)
+	(sheet
+		(at 76.2 5.08)
+		(size 15.24 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02fbda3f-e970-4744-a237-b375e01ebf1e")
+		(property "Sheetname" "pmio_aiv_voltage_channel"
+			(at 76.2 4.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pmio_aiv_voltage_channel.kicad_sch"
+			(at 76.2 13.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_images"
+				(path "/2faf2419-6ff5-4f99-ba44-f714477e38cc"
+					(page "6")
+				)
+			)
+		)
+	)
 	(sheet
 		(at 7.62 38.1)
 		(size 12.7 7.62)
@@ -18,11 +64,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "80bce2bd-95b9-42a1-b925-6881e7c5f57a")
 		(property "Sheetname" "pmcnv_count_push_pull"
 			(at 7.62 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32,6 +80,8 @@
 		)
 		(property "Sheetfile" "pmcnv_count_puch_pull.kicad_sch"
 			(at 7.62 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -60,11 +110,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "97b49096-6021-48c7-9bcd-4eedcacab871")
 		(property "Sheetname" "pmcnv_count_open_collector_npn"
 			(at 7.62 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -74,6 +126,8 @@
 		)
 		(property "Sheetfile" "pmcnv_count_open_collector_npn.kicad_sch"
 			(at 7.62 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -102,11 +156,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "c7952a71-ec41-43ce-99cf-87fc111e4b4f")
 		(property "Sheetname" "pmcnv_count_voltage_output"
 			(at 7.62 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -116,6 +172,8 @@
 		)
 		(property "Sheetfile" "pmcnv_count_voltage_output.kicad_sch"
 			(at 7.62 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -144,11 +202,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "e9652961-f5c6-4a29-92d3-55f0733f2c18")
 		(property "Sheetname" "pmcnv_count_open_collector_pnp"
 			(at 7.62 4.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -158,6 +218,8 @@
 		)
 		(property "Sheetfile" "pmcnv_count_open_collector_pnp.kicad_sch"
 			(at 7.62 13.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -169,6 +231,52 @@
 			(project "kicad_images"
 				(path "/2faf2419-6ff5-4f99-ba44-f714477e38cc"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 17.78)
+		(size 15.24 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ea2ef66e-3dc6-4275-b920-7b8cced0e917")
+		(property "Sheetname" "pmio_aiv_current_channel"
+			(at 76.2 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pmio_aiv_current_channel.kicad_sch"
+			(at 76.2 23.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kicad_images"
+				(path "/2faf2419-6ff5-4f99-ba44-f714477e38cc"
+					(page "7")
 				)
 			)
 		)

@@ -1,0 +1,89 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_: 
+BU_: node pmio_dix32 
+BO_ 119 pmio_dix32: 8 node
+   SG_ module_address : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+   SG_ ch00 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch01 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 120 pmcp_llp: 4 node
+   SG_ ch00 : 0|64@3- (1,0) [0|1] "" node
+
+BO_ 2147483648 pmio_dix32_status: 5 pmio_dix32
+   SG_ address : 0|8@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch00 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch01 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch02 : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch03 : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch04 : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch05 : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch06 : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch07 : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch08 : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch09 : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch10 : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch11 : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch12 : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch13 : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch14 : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch15 : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch16 : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch17 : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch18 : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch19 : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch20 : 28|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch21 : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch22 : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch23 : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch24 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch25 : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch26 : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch27 : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch28 : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch29 : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch30 : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+   SG_ ch31 : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+
+CM_ SG_ 2147483648 address "Адрес_модуля";
+BA_DEF_ BO_ "GenMsgBackgroundColor" STRING ;
+BA_DEF_ BO_ "GenMsgForegroundColor" STRING ;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_DEF_ "GenMsgBackgroundColor" "#141618";
+BA_DEF_DEF_ "GenMsgForegroundColor" "#fcfcfc";
+BA_DEF_DEF_ "matchingcriteria" 0;
+BA_DEF_DEF_ "filterlabeling" 0;
+BA_ "GenMsgForegroundColor" BO_ 2147483648 "#000000";
+VAL_ 120 ch00 12 "123" 123 "345345";
