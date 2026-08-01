@@ -2275,7 +2275,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "kicad_inventree_lib:CA-IS3050G"
+		(symbol "kicad_inventree_lib:CA-IS1044S"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2294,7 +2294,7 @@
 					)
 				)
 			)
-			(property "Value" "CA-IS3050G"
+			(property "Value" "CA-IS1044S"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2304,7 +2304,7 @@
 					)
 				)
 			)
-			(property "Footprint" "kicad_inventree_lib:SOIC8_CA-IS305_CLG"
+			(property "Footprint" "kicad_inventree_lib:SOIC-8_3.9x4.9mm_P1.27mm"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2316,7 +2316,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://inventree.network/web/part/418/details"
+			(property "Datasheet" "http://inventree.network/web/part/462/attachments"
 				(at -2.54 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2339,7 +2339,7 @@
 					)
 				)
 			)
-			(property "part_ipn" "CA-IS3050G"
+			(property "part_ipn" "CA-IS1044S"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2350,7 +2350,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "CA-IS3050G"
+			(property "ki_keywords" "CA-IS1044S"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2372,7 +2372,7 @@
 					)
 				)
 			)
-			(symbol "CA-IS3050G_0_1"
+			(symbol "CA-IS1044S_0_1"
 				(polyline
 					(pts
 						(xy -12.7 0) (xy -12.7 -17.78)
@@ -2422,7 +2422,7 @@
 					)
 				)
 			)
-			(symbol "CA-IS3050G_1_1"
+			(symbol "CA-IS1044S_1_1"
 				(pin power_in line
 					(at -10.16 5.08 270)
 					(length 5.08)
@@ -2444,7 +2444,7 @@
 				(pin unspecified line
 					(at -17.78 -7.62 0)
 					(length 5.08)
-					(name "RXD"
+					(name "TXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2462,7 +2462,7 @@
 				(pin unspecified line
 					(at -17.78 -10.16 0)
 					(length 5.08)
-					(name "TXD"
+					(name "RXD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2495,10 +2495,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 10.16 -22.86 90)
+				(pin unspecified line
+					(at 17.78 -10.16 180)
 					(length 5.08)
-					(name "GND2"
+					(name "CANL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2514,9 +2514,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 17.78 -10.16 180)
+					(at 17.78 -7.62 180)
 					(length 5.08)
-					(name "CANL"
+					(name "CANH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2531,10 +2531,10 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 17.78 -7.62 180)
+				(pin power_out line
+					(at 10.16 -22.86 90)
 					(length 5.08)
-					(name "CANH"
+					(name "GND2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5005,6 +5005,209 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "kicad_inventree_lib:SolderJumper_2_Open_0.6mm"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open_0.6mm"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kicad_inventree_lib:SolderJumper-2_0.6mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0.6mm_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0.6mm_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "kicad_inventree_lib:TS-1088-AR02016"
 			(pin_names
 				(offset 0.254)
@@ -5709,8 +5912,8 @@
 		(uuid "1e759d4e-58d2-4249-b01f-0fabd2e2964a")
 	)
 	(rectangle
-		(start 101.6 25.4)
-		(end 177.8 73.66)
+		(start 91.44 25.4)
+		(end 182.88 86.36)
 		(stroke
 			(width 0)
 			(type dash)
@@ -5790,7 +5993,7 @@
 		(uuid "17b0db78-5313-4381-bd62-80b5c1b30288")
 	)
 	(junction
-		(at 254 154.94)
+		(at 259.08 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ae41211-497d-4743-99ea-82c9db81503f")
@@ -5800,12 +6003,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ca1eb8b-37c0-40cc-9bda-8237376002a3")
-	)
-	(junction
-		(at 149.86 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27334e70-7397-4d99-aa61-332b4ba14b7d")
 	)
 	(junction
 		(at 180.34 119.38)
@@ -5916,6 +6113,12 @@
 		(uuid "b42f576c-ee49-4542-957b-10bb6b007fc8")
 	)
 	(junction
+		(at 129.54 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b48bf7cd-0f26-4792-8add-791aaa1c76f8")
+	)
+	(junction
 		(at 30.48 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5940,12 +6143,6 @@
 		(uuid "bba5fa23-dcb6-4caf-92a2-a13904f75031")
 	)
 	(junction
-		(at 129.54 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c0c21d07-3660-4b8e-8866-e50d48eaa3b5")
-	)
-	(junction
 		(at 30.48 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5968,6 +6165,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2bf4166-346f-456b-9d3e-1a276f4030f8")
+	)
+	(junction
+		(at 149.86 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f515ab23-e96d-4d18-ad79-207903f9344e")
 	)
 	(junction
 		(at 139.7 160.02)
@@ -6031,6 +6234,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 83.82) (xy 132.08 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0263d08f-d7cd-4dbc-bba2-ac1a1e9ab151")
+	)
+	(wire
+		(pts
 			(xy 30.48 45.72) (xy 63.5 45.72)
 		)
 		(stroke
@@ -6041,7 +6254,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 119.38) (xy 271.78 119.38)
+			(xy 259.08 119.38) (xy 271.78 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6251,16 +6464,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 60.96) (xy 104.14 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2df07f34-5b17-4283-a736-5f523e753661")
-	)
-	(wire
-		(pts
 			(xy 160.02 128.27) (xy 160.02 129.54)
 		)
 		(stroke
@@ -6421,7 +6624,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 116.84) (xy 254 114.3)
+			(xy 259.08 116.84) (xy 259.08 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6461,7 +6664,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 154.94) (xy 271.78 154.94)
+			(xy 259.08 154.94) (xy 271.78 154.94)
 		)
 		(stroke
 			(width 0)
@@ -6568,16 +6771,6 @@
 			(type default)
 		)
 		(uuid "5e158c14-6dec-4bcb-befd-a1a09dbc9993")
-	)
-	(wire
-		(pts
-			(xy 104.14 69.85) (xy 104.14 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6260dad7-5d1d-4846-b29e-ccb62b6f78a1")
 	)
 	(wire
 		(pts
@@ -6821,7 +7014,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 154.94) (xy 254 157.48)
+			(xy 259.08 154.94) (xy 259.08 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7331,7 +7524,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 119.38) (xy 254 154.94)
+			(xy 259.08 119.38) (xy 259.08 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7341,7 +7534,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 116.84) (xy 271.78 116.84)
+			(xy 259.08 116.84) (xy 271.78 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7451,6 +7644,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 83.82) (xy 105.41 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f75d6e96-7598-4308-b357-0d33a6a12bb6")
+	)
+	(wire
+		(pts
 			(xy 181.61 210.82) (xy 187.96 210.82)
 		)
 		(stroke
@@ -7540,7 +7743,7 @@
 		(uuid "2429db42-b3a4-45d1-a0f6-711da2fc8706")
 	)
 	(label "CAN_TX"
-		(at 170.18 53.34 180)
+		(at 170.18 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7710,7 +7913,7 @@
 		(uuid "7c003997-40a5-41ab-8353-5d65559daba5")
 	)
 	(label "IBUS_CAN_H"
-		(at 104.14 60.96 0)
+		(at 93.98 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7720,7 +7923,7 @@
 		(uuid "841cb5f6-2177-45d0-9099-3811765d9afe")
 	)
 	(label "CAN_RX"
-		(at 170.18 50.8 180)
+		(at 170.18 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7860,12 +8063,12 @@
 		(uuid "b69b5d1f-d057-4936-bef7-41fb847e355e")
 	)
 	(label "IBUS_CAN_L"
-		(at 104.14 71.12 0)
+		(at 132.08 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c1efcebe-3878-47d1-a6d6-bee4d1aa67b9")
 	)
@@ -8069,7 +8272,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 254 157.48 0)
+		(at 259.08 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8080,7 +8283,7 @@
 		(fields_autoplaced yes)
 		(uuid "277a1e1f-01a4-4b51-8964-808418ff62f6")
 		(property "Reference" "#PWR012"
-			(at 254 163.83 0)
+			(at 259.08 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8091,7 +8294,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 254 162.56 0)
+			(at 259.08 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8101,7 +8304,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 157.48 0)
+			(at 259.08 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8112,7 +8315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 157.48 0)
+			(at 259.08 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8123,7 +8326,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 254 157.48 0)
+			(at 259.08 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8623,6 +8826,87 @@
 			(project "EKMC-ESP32C3"
 				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_inventree_lib:SolderJumper_2_Open_0.6mm")
+		(at 109.22 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51c23d46-a44b-4d73-9857-212408955608")
+		(property "Reference" "JP1"
+			(at 109.22 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open_0.6mm"
+			(at 109.22 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "kicad_inventree_lib:SolderJumper-2_0.6mm"
+			(at 109.22 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 109.22 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ed6363d-8c06-47bd-94dc-57ab773a3fe9")
+		)
+		(pin "2"
+			(uuid "9ed63757-7a3e-4424-9bb3-3e6aad915b33")
+		)
+		(instances
+			(project "EKMC-ESP32C3"
+				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -10170,6 +10454,117 @@
 					(variant
 						(name "13")
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad_inventree_lib:CA-IS1044S")
+		(at 139.7 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d8c8171-601d-4b07-922f-34debf9bd664")
+		(property "Reference" "U1"
+			(at 139.7 38.1 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "CA-IS1044S"
+			(at 139.7 40.64 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "kicad_inventree_lib:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 139.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://inventree.network/web/part/462/attachments"
+			(at 142.24 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "part_ipn" "CA-IS1044S"
+			(at 139.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "7bea9fbe-28c5-474b-9ade-ccdad319e22b")
+		)
+		(pin "6"
+			(uuid "d1b907f5-d82e-4f1b-9729-0e2eef10d6c1")
+		)
+		(pin "3"
+			(uuid "317b1aa6-2378-4371-a6d2-66cf76576108")
+		)
+		(pin "5"
+			(uuid "fcd8a2a9-6ceb-465f-9017-dcb36f1ce24b")
+		)
+		(pin "8"
+			(uuid "ba9422cb-c551-4e9f-bd15-0c164d7f161f")
+		)
+		(pin "1"
+			(uuid "55525329-cba1-425d-87b7-72114fa3dec7")
+		)
+		(pin "7"
+			(uuid "d8766009-7f7c-48cb-8b6d-6a4c39f368b3")
+		)
+		(pin "2"
+			(uuid "18a2e203-a3b9-4104-8a5e-58050ccbf7fd")
+		)
+		(instances
+			(project "EKMC-ESP32C3"
+				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
+					(reference "U1")
+					(unit 1)
 				)
 			)
 		)
@@ -12220,7 +12615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a669822-ae12-4d69-b218-5d7e0ecef82d")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 111.76 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12394,228 +12789,7 @@
 		(instances
 			(project "EKMC-ESP32C3"
 				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kicad_inventree_lib:CA-IS3050G")
-		(at 139.7 43.18 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e53a5b0-e255-40ea-a0c1-737b00fc0523")
-		(property "Reference" "U1"
-			(at 139.7 38.1 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "CA-IS3050G"
-			(at 139.7 40.64 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "kicad_inventree_lib:SOIC8_CA-IS305_CLG"
-			(at 139.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://inventree.network/web/part/418/details"
-			(at 142.24 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "part_ipn" "CA-IS3050G"
-			(at 139.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "opt_1" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Availability" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Check_prices" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description_1" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MP" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "optional_note" ""
-			(at 139.7 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "d461c7de-80ad-41f9-99a9-073b455e48d0")
-		)
-		(pin "6"
-			(uuid "d8708b54-41d7-453b-bced-a9c76b878acf")
-		)
-		(pin "5"
-			(uuid "5488396f-1a09-4f4c-a37f-ef9d78b417b8")
-		)
-		(pin "8"
-			(uuid "a71b15c3-7e5a-4aab-82e6-1399cf2659af")
-		)
-		(pin "4"
-			(uuid "a2816c23-665c-4a0d-80e5-6b05c7e22ce2")
-		)
-		(pin "1"
-			(uuid "ff7ad472-567d-4da0-adef-0fa91d207de1")
-		)
-		(pin "2"
-			(uuid "02f08a79-680e-4621-aa8d-0af8ffd87b7b")
-		)
-		(pin "3"
-			(uuid "bdbc99cd-55ff-4ac6-83a6-81e90c8500af")
-		)
-		(instances
-			(project "EKMC-ESP32C3"
-				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
-					(reference "U1")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -14302,7 +14476,7 @@
 	)
 	(symbol
 		(lib_id "kicad_inventree_lib:R_120R_0603_1%")
-		(at 104.14 66.04 0)
+		(at 116.84 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14312,30 +14486,28 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5442f43-553a-4648-8880-67701246087a")
-		(property "Reference" "R1"
-			(at 106.68 64.7699 0)
+		(property "Reference" "R2"
+			(at 116.84 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "120R"
-			(at 106.68 67.3099 0)
+			(at 116.84 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "kicad_inventree_lib:R_0603_1608Metric"
-			(at 102.362 66.04 90)
+			(at 116.84 85.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14346,7 +14518,7 @@
 			)
 		)
 		(property "Datasheet" "http://inventree.network/web/part/366/details"
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14357,7 +14529,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14368,7 +14540,7 @@
 			)
 		)
 		(property "part_ipn" "R_120R_0603_1%"
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14379,7 +14551,7 @@
 			)
 		)
 		(property "Availability" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14390,7 +14562,7 @@
 			)
 		)
 		(property "Check_prices" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14401,7 +14573,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14412,7 +14584,7 @@
 			)
 		)
 		(property "MF" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14423,7 +14595,7 @@
 			)
 		)
 		(property "MP" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14434,7 +14606,7 @@
 			)
 		)
 		(property "Package" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14445,7 +14617,7 @@
 			)
 		)
 		(property "Price" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14456,7 +14628,7 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,7 +14639,7 @@
 			)
 		)
 		(property "optional_note" ""
-			(at 104.14 66.04 0)
+			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14486,7 +14658,7 @@
 		(instances
 			(project "EKMC-ESP32C3"
 				(path "/b3eaa44c-532d-45fb-8b0d-6b7582e3e452"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -14832,7 +15004,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 254 114.3 0)
+		(at 259.08 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14842,7 +15014,7 @@
 		(dnp no)
 		(uuid "e98dce8c-10f1-4470-ad69-518ea431c5f1")
 		(property "Reference" "#PWR011"
-			(at 254 118.11 0)
+			(at 259.08 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14853,7 +15025,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 254 109.22 0)
+			(at 259.08 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14863,7 +15035,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 114.3 0)
+			(at 259.08 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14874,7 +15046,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 114.3 0)
+			(at 259.08 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14885,7 +15057,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 254 114.3 0)
+			(at 259.08 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
