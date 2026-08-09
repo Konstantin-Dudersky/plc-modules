@@ -1,9 +1,9 @@
 ```sh
-cargo build --release; cp target/release/bom_sum ./bin
+cargo build --release; cp target/release/all_parts bin/
 ```
 
 Запустить
 
 ```sh
-./bin/bom_sum 
+./bin/all_parts; libreoffice all_parts.csv
 ```
