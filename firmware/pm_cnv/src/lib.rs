@@ -8,6 +8,7 @@ use rsiot::components_config::i2c_master::I2cAddress;
 
 pub mod PMCMV_INA226x4_v000001;
 pub mod PMCMV_PWMx16_v000001;
+pub mod PMCMV_PWMx16_v000001_;
 pub mod PMCNV_AIWx4_v000002;
 pub mod PMCNV_DIx16_v000010;
 pub mod PMCNV_DQx16_v000006;
