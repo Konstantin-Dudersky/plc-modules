@@ -1,0 +1,21 @@
+set positional-arguments
+
+# Компилирование всех прошивок
+compile_all:
+    nu scripts/compile.nu EKIO-AIT-v000100
+    nu scripts/compile.nu EKIO-AIW-v000100
+
+# Подключение к консоли ESP
+monitor:
+    espflash monitor
+
+
+# Модуль EK-IO-AIT-v0.1.0
+EK-IO-AIT-v000100:
+    nu scripts/compile.nu $0
+    nu scripts/load.nu $0
+
+# Модуль EK-IO-AIW-v0.1.0
+EK-IO-AIW-v000100:
+    nu scripts/compile.nu $0
+    nu scripts/load.nu $0
