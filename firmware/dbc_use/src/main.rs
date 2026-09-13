@@ -11,7 +11,6 @@ fn main() {
     )
     .unwrap();
 
-    let id = msg.id();
     let msg_ait = can_messages::AitMeas::new(
         0x20,
         0,

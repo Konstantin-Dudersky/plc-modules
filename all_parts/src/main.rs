@@ -99,7 +99,7 @@ fn visit_dirs(dir: &Path) -> Result<(), Error> {
         let data = request_part::req_part(
             &client,
             part_ipn,
-            "Token inv-41bf74942ff22d236887c95ed06ce5c05dfe4284-20260606",
+            "Token inv-34f716bbb17f3757d26b85133096b3ed2f5cec5a-20260822",
             "http://inventree.network/api",
         )
         .unwrap();

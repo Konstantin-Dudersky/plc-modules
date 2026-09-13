@@ -6,9 +6,10 @@ edition = "2024"
 [dependencies]
 dbc-data = {version = "*"}
 bitvec = {version = "*"}
-anyhow = "1.0.103"
+anyhow = "1.0.104"
 embedded-can = "*"
+arbitrary = "1.4.2"
 
 [build-dependencies]
-anyhow = "1.0.103"
+anyhow = "1.0.104"
 dbc-codegen = { git = "https://github.com/oxibus/dbc-codegen.git" }

@@ -15,6 +15,7 @@ use rsiot::{
 };
 use strum::FromRepr;
 use tokio::sync::mpsc;
+use tracing::warn;
 
 use crate::chips::MCP23S17;
 
@@ -89,62 +90,70 @@ where
             fn_response_to_buffer: |response, buffer| {
                 let request_kind: RequestKind = response.request_kind.try_into()?;
 
+                let response_payload = match response.payload {
+                    Ok(payload) => payload,
+                    Err(err) => {
+                        warn!("Error reading state: {}", err);
+                        return ResponseResult::error(err);
+                    }
+                };
+
                 match request_kind {
                     RequestKind::Init => (),
                     RequestKind::CheckButtons => {
                         let mut row: usize;
 
                         row = 0;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 1;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 2;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 3;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 4;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 5;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 6;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();
                         }
 
                         row = 7;
-                        let col_index = check_buttons_in_row(response.payload[row][0]);
+                        let col_index = check_buttons_in_row(response_payload[row][0]);
                         if let Some(col_index) = col_index {
                             buffer.pressed_button = Some((row as u8, col_index));
                             return ResponseResult::ok();

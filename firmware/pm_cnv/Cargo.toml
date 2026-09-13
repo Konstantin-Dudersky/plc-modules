@@ -8,12 +8,12 @@ anyhow = "*"
 rsiot = { path = "/mnt/data/projects/rsiot/", features = ["executor"] }
 rsiot-physical-quantities = { path = "../../../rsiot-physical-quantities" }
 tokio = { version = "*", features = ["sync"] }
-async-trait = "*"
+async-trait = { version = "0.1.92" }
 serde = { version = "*", features = ["derive"] }
-tracing = "*"
+tracing = { version = "0.1.44" }
 strum = { version = "*", features = ["derive"] }
-bit-vec = "0.9.1"
-bitvec = "1.0.1"
+bit-vec = { version = "0.10.1"}
+bitvec = { version = "1.1.1" }
 
 
 [dev-dependencies]

@@ -1,6 +1,6 @@
 /// The name of the DBC file this code was generated from
 #[allow(dead_code)]
-pub const DBC_FILE_NAME: &str = "../plc_modules.dbc";
+pub const DBC_FILE_NAME: &str = "../ek_modules.dbc,../add_file.dbc";
 /// The version of the DBC file this code was generated from
 #[allow(dead_code)]
 pub const DBC_FILE_VERSION: &str = "";
@@ -38,6 +38,8 @@ pub enum Messages {
     Llp(Llp),
     /// RQ_control
     RqControl(RqControl),
+    /// test_add_file
+    TestAddFile(TestAddFile),
 }
 #[allow(
     clippy::absurd_extreme_comparisons,
@@ -61,6 +63,9 @@ impl Messages {
             DiStatus::MESSAGE_ID => Messages::DiStatus(DiStatus::try_from(payload)?),
             Llp::MESSAGE_ID => Messages::Llp(Llp::try_from(payload)?),
             RqControl::MESSAGE_ID => Messages::RqControl(RqControl::try_from(payload)?),
+            TestAddFile::MESSAGE_ID => {
+                Messages::TestAddFile(TestAddFile::try_from(payload)?)
+            }
             id => return Err(CanError::UnknownMessageId(id)),
         };
         Ok(res)
@@ -2857,6 +2862,85 @@ impl core::fmt::Debug for RqControl {
                 .finish()
         } else {
             f.debug_tuple("RqControl").field(&self.raw).finish()
+        }
+    }
+}
+/// test_add_file
+///
+/// - Standard ID: 99 (0x63)
+/// - Size: 8 bytes
+#[derive(Clone, Copy)]
+pub struct TestAddFile {
+    raw: [u8; 8],
+}
+#[allow(
+    clippy::absurd_extreme_comparisons,
+    clippy::excessive_precision,
+    clippy::manual_range_contains,
+    clippy::unnecessary_cast,
+    clippy::useless_conversion,
+    unused_comparisons,
+    unused_variables,
+)]
+#[allow(dead_code)]
+impl TestAddFile {
+    pub const MESSAGE_ID: embedded_can::Id = Id::Standard(unsafe {
+        StandardId::new_unchecked(0x63)
+    });
+    /// Construct new test_add_file from values
+    pub fn new() -> Result<Self, CanError> {
+        let res = Self { raw: [0u8; 8] };
+        Ok(res)
+    }
+    /// Access message payload raw value
+    pub fn raw(&self) -> &[u8; 8] {
+        &self.raw
+    }
+}
+impl core::convert::TryFrom<&[u8]> for TestAddFile {
+    type Error = CanError;
+    #[inline(always)]
+    fn try_from(payload: &[u8]) -> Result<Self, Self::Error> {
+        if payload.len() != 8 {
+            return Err(CanError::InvalidPayloadSize);
+        }
+        let mut raw = [0u8; 8];
+        raw.copy_from_slice(&payload[..8]);
+        Ok(Self { raw })
+    }
+}
+impl embedded_can::Frame for TestAddFile {
+    fn new(id: impl Into<Id>, data: &[u8]) -> Option<Self> {
+        if id.into() != Self::MESSAGE_ID { None } else { data.try_into().ok() }
+    }
+    fn new_remote(_id: impl Into<Id>, _dlc: usize) -> Option<Self> {
+        unimplemented!()
+    }
+    fn is_extended(&self) -> bool {
+        match self.id() {
+            Id::Standard(_) => false,
+            Id::Extended(_) => true,
+        }
+    }
+    fn is_remote_frame(&self) -> bool {
+        false
+    }
+    fn id(&self) -> Id {
+        Self::MESSAGE_ID
+    }
+    fn dlc(&self) -> usize {
+        self.raw.len()
+    }
+    fn data(&self) -> &[u8] {
+        &self.raw
+    }
+}
+impl core::fmt::Debug for TestAddFile {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
+        if f.alternate() {
+            f.debug_struct("TestAddFile").finish()
+        } else {
+            f.debug_tuple("TestAddFile").field(&self.raw).finish()
         }
     }
 }

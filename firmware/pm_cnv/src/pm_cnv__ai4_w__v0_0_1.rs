@@ -15,7 +15,7 @@ use rsiot::{
 };
 use strum::FromRepr;
 use tokio::sync::mpsc;
-use tracing::info;
+use tracing::{info, warn};
 
 use crate::chips::ad7190::{self, SRChannel};
 
@@ -196,6 +196,14 @@ where
             fn_response_to_buffer: |response, buffer| {
                 let request_kind: RequestKind = response.request_kind.try_into()?;
                 let response_payload = response.payload;
+
+                let response_payload = match response_payload {
+                    Ok(payload) => payload,
+                    Err(err) => {
+                        warn!("Error reading state: {}", err);
+                        return ResponseResult::error(err);
+                    }
+                };
 
                 match request_kind {
                     RequestKind::Reset => (),
