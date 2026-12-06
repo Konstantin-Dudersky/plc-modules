@@ -179,6 +179,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,6 +191,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -201,6 +203,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -492,6 +495,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -555,27 +559,12 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
-      "+3.3V_IB": [
-        "PWR_IB"
-      ],
-      "+3.3V_MCU": [
-        "PWR_MCU"
-      ],
       "+3V3_IF": [
         "power"
       ],
-      "+5V_IB": [
-        "PWR_IB"
-      ],
       "+5V_IF": [
-        "power"
-      ],
-      "+5V_MCU": [
-        "PWR_MCU"
-      ],
-      "+V_IFC": [
         "power"
       ],
       "/IBUS_3V3": [
@@ -584,33 +573,15 @@
       "/IBUS_5V": [
         "IBUS_PWR"
       ],
-      "/IBUS_RST": [
-        "IBUS_PWR"
-      ],
-      "GND_IB": [
-        "ground"
-      ],
       "GND_IF": [
-        "ground"
-      ],
-      "GND_IFC": [
-        "ground"
-      ],
-      "GND_MCU": [
         "ground"
       ],
       "IBUS_24V": [
         "IBUS_PWR"
       ],
-      "IBUS_3V3": [
-        "IBUS_PWR"
-      ],
       "IBUS_GND": [
         "IBUS_GND",
         "ground"
-      ],
-      "Net-(J100-Pin_11-Pad18)": [
-        "IBUS_PWR"
       ]
     },
     "netclass_patterns": []
@@ -761,7 +732,7 @@
         "uuid": "111a14f5-9818-484f-87ba-4805b78022f2"
       }
     ],
-    "used_designators": "RN1-5,Q1-8,U1-5,MC1,R1-16,JP1-8,H1-4,C1-6,SP1,#PWR1-24,PS1-6,J1-21",
+    "used_designators": "#PWR1-24,C1-6,H1-4,J1-21,JP1-8,MC1,PS1-6,Q1-8,R1-16,RN1-5,SP1,U1-5",
     "variants": [
       {
         "name": "13"

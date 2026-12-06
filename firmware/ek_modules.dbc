@@ -39,7 +39,7 @@ BO_ 2 EK_module_started: 2 Vector__XXX
    SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ module_type : 8|8@1+ (1,0) [0|63] "" Vector__XXX
 
-BO_ 48 EKIO_AIT_module_status: 8 Vector__XXX
+BO_ 48 EK_IO_AIT_module_status: 8 Vector__XXX
    SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ ads1115_0_init_completed : 8|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ads1115_1_init_completed : 9|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -50,7 +50,7 @@ BO_ 48 EKIO_AIT_module_status: 8 Vector__XXX
    SG_ ads1115_0_response_err_count : 16|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ tmp75_response_err_count : 20|4@1+ (1,0) [0|15] "" Vector__XXX
 
-BO_ 49 EKIO_AIT_channel_status: 8 Vector__XXX
+BO_ 49 EK_IO_AIT_channel_status: 8 Vector__XXX
    SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ channel_number : 4|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ tc_type : 8|4@1+ (1,0) [0|15] "" Vector__XXX
@@ -59,22 +59,22 @@ BO_ 49 EKIO_AIT_channel_status: 8 Vector__XXX
    SG_ temperature_cold_junction : 47|11@1+ (0.1,-40) [-40|100] "℃" Vector__XXX
    SG_ out_of_range : 58|1@1+ (1,0) [0|0] "" Vector__XXX
 
-BO_ 50 EKIO_AIW_module_status: 2 Vector__XXX
+BO_ 50 EK_IO_AIW_module_status: 2 Vector__XXX
    SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ temperature : 4|11@1+ (0.1,-50) [-50|150] "℃" Vector__XXX
 
-BO_ 51 EKIO_AIW_channel_status: 4 Vector__XXX
-   SG_ module_address : 0|4@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 51 EK_IO_AIW_channel_status: 4 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ channel_number : 4|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ value : 8|24@1+ (1e-06,-1) [-1|1] "" Vector__XXX
 
-BO_ 64 EKIO_AIV_status: 8 Vector__XXX
+BO_ 64 EK_IO_AIV_status: 8 Vector__XXX
    SG_ address : 0|8@1+ (1,0) [0|255] "" Vector__XXX
    SG_ channel : 8|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ value : 16|32@1- (1e-06,-1) [-1|1] "" Vector__XXX
 
-BO_ 80 EKIO_DI_status: 5 Vector__XXX
-   SG_ address : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 80 EK_IO_DI_status: 5 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ ch00 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch01 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch02 : 10|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -108,8 +108,8 @@ BO_ 80 EKIO_DI_status: 5 Vector__XXX
    SG_ ch30 : 38|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch31 : 39|1@1+ (1,0) [0|1] "" Vector__XXX
 
-BO_ 81 EKIO_RQ_control: 2 Vector__XXX
-   SG_ address : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 81 EK_IO_RQ_control: 2 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
    SG_ ch0 : 8|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch1 : 9|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch2 : 10|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -118,6 +118,27 @@ BO_ 81 EKIO_RQ_control: 2 Vector__XXX
    SG_ ch5 : 13|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch6 : 14|1@1+ (1,0) [0|1] "" Vector__XXX
    SG_ ch7 : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 47 EK_IO_AIR_channel_status: 8 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ channel_number : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ temperature : 8|17@1+ (1,-300) [-300|1000] "℃" Vector__XXX
+   SG_ resistance : 25|20@1+ (1e-06,0) [0|1] "" Vector__XXX
+
+BO_ 44 EK_IO_AIPDC_module_status: 8 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 45 EK_IO_AIPDC_channel_status_1: 8 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ channel_number : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ shunt_voltage : 8|21@1+ (0.0001,-82) [-82|82] "мВ" Vector__XXX
+   SG_ bus_voltage : 29|23@1+ (1e-05,0) [0|42] "В" Vector__XXX
+
+BO_ 46 EK_IO_AIPDC_channel_status_2: 8 Vector__XXX
+   SG_ module_address : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ channel_number : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+   SG_ current : 8|24@1+ (1e-06,0) [0|10] "А" Vector__XXX
+   SG_ power : 32|29@1+ (1e-06,0) [0|360] "Вт" Vector__XXX
 
 CM_ BO_ 0 "Периодически рассылается контроллером";
 CM_ BO_ 2 "Периодически рассылается контроллером";
@@ -131,17 +152,81 @@ CM_ SG_ 50 module_address "Адрес_модуля";
 CM_ SG_ 50 temperature "Температура_AD7193";
 CM_ BO_ 51 "Показания отдельного канала";
 CM_ SG_ 51 module_address "Адрес_модуля";
-CM_ SG_ 80 address "Module address";
-CM_ SG_ 81 ch0 "Set CH0 state";
-CM_ SG_ 81 ch1 "Set CH1 state";
-CM_ SG_ 81 ch2 "Set CH2 state";
-CM_ SG_ 81 ch3 "Set CH3 state";
-CM_ SG_ 81 ch4 "Set CH4 state";
-CM_ SG_ 81 ch5 "Set CH5 state";
-CM_ SG_ 81 ch6 "Set CH6 state";
-CM_ SG_ 81 ch7 "Set CH7 state";
+CM_ SG_ 51 channel_number "Номер_канала";
+CM_ BO_ 80 "Состояние дискретных входов";
+CM_ SG_ 80 module_address "Адрес_модуля";
+CM_ SG_ 80 ch00 "Состояние_канала_CH00";
+CM_ SG_ 80 ch01 "Состояние_канала_CH01";
+CM_ SG_ 80 ch02 "Состояние_канала_CH02";
+CM_ SG_ 80 ch03 "Состояние_канала_CH03";
+CM_ SG_ 80 ch04 "Состояние_канала_CH04";
+CM_ SG_ 80 ch05 "Состояние_канала_CH05";
+CM_ SG_ 80 ch06 "Состояние_канала_CH06";
+CM_ SG_ 80 ch07 "Состояние_канала_CH07";
+CM_ SG_ 80 ch08 "Состояние_канала_CH08";
+CM_ SG_ 80 ch09 "Состояние_канала_CH09";
+CM_ SG_ 80 ch10 "Состояние_канала_CH10";
+CM_ SG_ 80 ch11 "Состояние_канала_CH11";
+CM_ SG_ 80 ch12 "Состояние_канала_CH12";
+CM_ SG_ 80 ch13 "Состояние_канала_CH13";
+CM_ SG_ 80 ch14 "Состояние_канала_CH14";
+CM_ SG_ 80 ch15 "Состояние_канала_CH15";
+CM_ SG_ 80 ch16 "Состояние_канала_CH16";
+CM_ SG_ 80 ch17 "Состояние_канала_CH17";
+CM_ SG_ 80 ch18 "Состояние_канала_CH18";
+CM_ SG_ 80 ch19 "Состояние_канала_CH19";
+CM_ SG_ 80 ch20 "Состояние_канала_CH20";
+CM_ SG_ 80 ch21 "Состояние_канала_CH21";
+CM_ SG_ 80 ch22 "Состояние_канала_CH22";
+CM_ SG_ 80 ch23 "Состояние_канала_CH23";
+CM_ SG_ 80 ch24 "Состояние_канала_CH24";
+CM_ SG_ 80 ch25 "Состояние_канала_CH25";
+CM_ SG_ 80 ch26 "Состояние_канала_CH26";
+CM_ SG_ 80 ch27 "Состояние_канала_CH27";
+CM_ SG_ 80 ch28 "Состояние_канала_CH28";
+CM_ SG_ 80 ch29 "Состояние_канала_CH29";
+CM_ SG_ 80 ch30 "Состояние_канала_CH30";
+CM_ SG_ 80 ch31 "Состояние_канала_CH31";
+CM_ SG_ 81 module_address "Адрес_модуля";
+CM_ SG_ 81 ch0 "Состояние_реле_CH0";
+CM_ SG_ 81 ch1 "Состояние_реле_CH1";
+CM_ SG_ 81 ch2 "Состояние_реле_CH2";
+CM_ SG_ 81 ch3 "Состояние_реле_CH3";
+CM_ SG_ 81 ch4 "Состояние_реле_CH4";
+CM_ SG_ 81 ch5 "Состояние_реле_CH5";
+CM_ SG_ 81 ch6 "Состояние_реле_CH6";
+CM_ SG_ 81 ch7 "Состояние_реле_CH7";
+CM_ BO_ 47 "Показания отдельного канала";
+CM_ SG_ 47 module_address "Адрес_модуля";
+CM_ SG_ 47 channel_number "Номер_канала";
+CM_ SG_ 47 temperature "Температура";
+CM_ SG_ 47 resistance "Сопротивление_как_доля_сопротивления_опорного_резистора";
+CM_ BO_ 44 "Статус модуля";
+CM_ SG_ 44 module_address "Адрес_модуля";
+CM_ BO_ 45 "Показания отдельного канала (1)";
+CM_ SG_ 45 module_address "Адрес_модуля";
+CM_ SG_ 45 channel_number "Номер_канала";
+CM_ SG_ 45 shunt_voltage "Падение_напряжения_на_шунте";
+CM_ SG_ 45 bus_voltage "Напряжение";
+CM_ BO_ 46 "Показания отдельного канала (2)";
+CM_ SG_ 46 module_address "Адрес_модуля";
+CM_ SG_ 46 channel_number "Номер_канала";
+CM_ SG_ 46 current "Ток";
+CM_ SG_ 46 power "Мощность";
+BA_DEF_ BO_ "VFrameFormat" ENUM "StandardCAN","ExtendedCAN","reserved","J1939PG";
+BA_DEF_ BO_ "VFrameFormat" ENUM "StandardCAN","ExtendedCAN","reserved","J1939PG","StandardCAN","ExtendedCAN","reserved","J1939PG";
 BA_DEF_ BO_ "GenMsgBackgroundColor" STRING ;
 BA_DEF_ BO_ "GenMsgForegroundColor" STRING ;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
 BA_DEF_ BO_ "matchingcriteria" INT 0 0;
 BA_DEF_ BO_ "filterlabeling" INT 0 0;
 BA_DEF_ BO_ "matchingcriteria" INT 0 0;
@@ -165,7 +250,14 @@ BA_DEF_DEF_ "filterlabeling" 0;
 BA_DEF_DEF_ "matchingcriteria" 0;
 BA_DEF_DEF_ "filterlabeling" 0;
 BA_ "GenMsgForegroundColor" BO_ 2 "#000000";
+BA_ "GenMsgBackgroundColor" BO_ 2 "#000000";
 BA_ "GenMsgForegroundColor" BO_ 48 "#000000";
+BA_ "GenMsgBackgroundColor" BO_ 48 "#000000";
 BA_ "GenMsgForegroundColor" BO_ 81 "#000000";
+BA_ "GenMsgBackgroundColor" BO_ 81 "#000000";
+BA_ "GenMsgForegroundColor" BO_ 47 "#000000";
+BA_ "GenMsgBackgroundColor" BO_ 47 "#000000";
+BA_ "GenMsgForegroundColor" BO_ 45 "#000000";
+BA_ "GenMsgBackgroundColor" BO_ 45 "#000000";
 VAL_ 2 module_type 0 "EKCP_LLP" 1 "EKIO_AIT" 2 "EKIO_AIW";
 VAL_ 49 tc_type 0 "K" 1 "J" 2 "N" 3 "R" 4 "S" 5 "B" 6 "T" 7 "E";

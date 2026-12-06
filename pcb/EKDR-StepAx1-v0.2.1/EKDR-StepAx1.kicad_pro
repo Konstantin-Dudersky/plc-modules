@@ -179,6 +179,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,6 +191,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -201,6 +203,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -494,6 +497,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -543,28 +547,13 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "+3.3V": [
         "PWR_CNV"
       ],
-      "+3.3V_IB": [
-        "PWR_IB"
-      ],
-      "+3.3V_MCU": [
-        "PWR_MCU"
-      ],
-      "+5V_IB": [
-        "PWR_IB"
-      ],
-      "+5V_MCU": [
-        "PWR_MCU"
-      ],
       "GND_DR": [
         "GND_CNV"
-      ],
-      "GND_MCU": [
-        "ground"
       ],
       "IBUS_GND": [
         "IBUS_GND"
@@ -802,7 +791,7 @@
         "uuid": "111a14f5-9818-484f-87ba-4805b78022f2"
       }
     ],
-    "used_designators": "J1-11,L1,H1-4,MC1,HS1-4,Q1-8,U1-8,D1,C1-46,PS1-2,#PWR1-55,SP1,JM1-2,JP1-8,R1-21",
+    "used_designators": "#PWR1-55,C1-46,D1,H1-4,HS1-4,J1-11,JM1-2,JP1-8,L1,MC1,PS1-2,Q1-8,R1-21,SP1,U1-8",
     "variants": [
       {
         "name": "13"
