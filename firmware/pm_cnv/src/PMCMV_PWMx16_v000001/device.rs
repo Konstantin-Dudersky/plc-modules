@@ -122,7 +122,7 @@ pub fn fn_init_requests(buffer: &Buffer) -> Vec<FieldbusRequest> {
     ]
 }
 
-pub fn fn_buffer_to_request(buffer: &Buffer) -> Result<Vec<FieldbusRequest>, anyhow::Error> {
+pub fn fn_buffer_to_request(buffer: &mut Buffer) -> Result<Vec<FieldbusRequest>, anyhow::Error> {
     let mut data = Vec::with_capacity(64);
 
     data.extend_from_slice(&buffer.write.ch15.registers());

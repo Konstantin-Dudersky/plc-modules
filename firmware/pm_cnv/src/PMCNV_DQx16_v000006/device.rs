@@ -73,7 +73,7 @@ pub fn fn_init_requests(buffer: &Buffer) -> Vec<FieldbusRequest> {
     )]
 }
 
-pub fn fn_buffer_to_request(buffer: &Buffer) -> Result<Vec<FieldbusRequest>, anyhow::Error> {
+pub fn fn_buffer_to_request(buffer: &mut Buffer) -> Result<Vec<FieldbusRequest>, anyhow::Error> {
     let reg_a = buffer.write.reg_a();
     let reg_b = buffer.write.reg_b();
     Ok(vec![FieldbusRequest::new(
